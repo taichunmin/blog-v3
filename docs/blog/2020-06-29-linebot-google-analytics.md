@@ -15,6 +15,10 @@ meta:
 
 # 追蹤 LINE Notify 的閱讀率 (開信率)
 
+::: warning Deprecated
+由於 LINE Notify 服務於 2025/03/31 結束[（詳見公告）](https://notify-bot.line.me/closing-announce)，本文僅作為均民的文章歷史紀錄。
+:::
+
 大家好，我是做出「LINE 數位版名片」的 LINE API 專家均民。
 
 繼上次的文章提到如何追蹤使用者是否看過 LINE 訊息，這篇文章要來示範如何在 LINE Notify 中追蹤使用者的閱讀率（開信率）！

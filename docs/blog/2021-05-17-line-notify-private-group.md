@@ -14,6 +14,10 @@ meta:
 
 # LINE Notify 訊息分類小技巧
 
+::: warning Deprecated
+由於 LINE Notify 服務於 2025/03/31 結束[（詳見公告）](https://notify-bot.line.me/closing-announce)，本文僅作為均民的文章歷史紀錄。
+:::
+
 大家好，我是做出「LINE 數位版名片」的 LINE API 專家均民。
 
 你有使用多個 LINE Notify 嗎？這篇文章要來分享一個小技巧，讓你可以把不同的訊息分類，還可以關閉部分訊息的提醒喔！

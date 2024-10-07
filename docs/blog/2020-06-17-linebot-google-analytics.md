@@ -15,6 +15,10 @@ meta:
 
 # 追蹤使用者有沒有看 LINE 訊息 (開信率)
 
+::: warning Deprecated
+由於 LINE Notify 服務於 2025/03/31 結束[（詳見公告）](https://notify-bot.line.me/closing-announce)，本文僅作為均民的文章歷史紀錄。
+:::
+
 大家好，我是做出「LINE 數位版名片」的 LINE API 專家均民。
 
 過去在寄送 E-mail 廣告信的時代，「開信率」一直是一個很重要的指標，在 LINE chatbot 中，我們也可以透過 Google Analytics 來追蹤使用者是否有打開聊天室並看到 Flex 訊息！
