@@ -98,7 +98,7 @@ module.exports = {
     [
       '@vuepress/google-analytics',
       {
-        'ga': 'UA-39556213-3'
+        'ga': 'G-KB8ZL6LPH5'
       }
     ],
     [
