@@ -69,7 +69,7 @@ LINE 在 2022/05/13 針對開發者發布了一個新功能[（查看英文公�
 ## 原始碼及參考連結
 
 ::: tip
-本文範例程式的原始碼授權為 MIT License，如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+本文範例程式的原始碼授權為 MIT License，如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [新聞: LINE 2022/05/13 發佈的新聞](https://developers.line.biz/en/news/2022/05/13/richmenu-keyboard/) by LINE

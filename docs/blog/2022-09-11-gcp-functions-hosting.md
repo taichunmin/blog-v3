@@ -507,7 +507,7 @@ gcloud iam workload-identity-pools providers describe "${MY_PROVIDER}" --project
 ## 原始碼及參考連結
 
 ::: tip
-本文範例程式的原始碼授權為 MIT License，如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+本文範例程式的原始碼授權為 MIT License，如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [Heroku 逐步取消免費方案公告 (英文)](https://blog.heroku.com/next-chapter)

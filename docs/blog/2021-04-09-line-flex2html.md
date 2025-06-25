@@ -65,7 +65,7 @@ flex2html('flex2html', flexJson)
 ## 原始碼與相關連結
 
 ::: tip
-本文範例程式的原始碼授權為 MIT License，如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+本文範例程式的原始碼授權為 MIT License，如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 1. [泰國的 LAE PamornT 在 LINE Developers Thailand 發佈的文章](https://medium.com/linedevth/cb8d32ece92a)

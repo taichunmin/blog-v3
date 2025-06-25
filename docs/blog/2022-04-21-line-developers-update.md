@@ -89,7 +89,7 @@ LIFF 插件還能夠使用 LIFF SDK 的 hook 功能，目前有兩個內建的 h
 ## 原始碼及參考連結
 
 ::: tip
-本文範例程式的原始碼授權為 MIT License，如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+本文範例程式的原始碼授權為 MIT License，如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [Webhook 重送機制實測原始碼](https://gist.github.com/taichunmin/2fee2f839d6b84859576f2851167a3c2)

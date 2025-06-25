@@ -119,7 +119,7 @@ meta:
 ## 相關連結
 
 ::: tip
-如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [「YouBike 微笑單車」](https://liff.line.me/1645278921-kWRPP32q/?accountId=youbike)官方帳號

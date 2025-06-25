@@ -676,7 +676,7 @@ Mifare Classic 1k 卡片內有 1024 Bytes 的記憶體，可切分成 16 個區�
 ## 原始碼及參考連結
 
 ::: tip
-本文範例程式的原始碼授權為 MIT License，如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+本文範例程式的原始碼授權為 MIT License，如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [均民所開發的 PN532.js](https://github.com/taichunmin/pn532.js)

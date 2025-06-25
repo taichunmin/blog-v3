@@ -91,7 +91,7 @@ meta:
 ## 相關連結
 
 ::: tip
-若有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+若有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [LINE Notify](https://notify-bot.line.me/)

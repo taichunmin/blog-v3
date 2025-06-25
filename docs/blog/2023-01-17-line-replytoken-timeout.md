@@ -63,7 +63,7 @@ meta:
 ## 原始碼及參考連結
 
 ::: tip
-本文範例程式的原始碼授權為 MIT License，如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+本文範例程式的原始碼授權為 MIT License，如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [近期 LINE 針對開發者的更新：驗證圖文選單、LIFF 插件、Webhook 重送機制](https://taichunmin.idv.tw/blog/2022-04-21-line-developers-update.html)

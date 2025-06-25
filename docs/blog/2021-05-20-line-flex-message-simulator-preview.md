@@ -89,7 +89,7 @@ Flex 訊息是 LINE 的一個特殊訊息格式，在訊息的客製化上，它
 ## 相關連結
 
 ::: tip
-若有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+若有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [新聞: LINE 2021/05/20 發佈的新聞](https://developers.line.biz/en/news/2021/05/20/send-test-message-flex-message-simulator/) by LINE

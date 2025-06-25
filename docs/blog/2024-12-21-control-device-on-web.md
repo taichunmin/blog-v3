@@ -530,7 +530,7 @@ try {
 
 ## 相關連結
 
-如果在看過文章之後，有想跟我進行交流，可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聊天。
+如果在看過文章之後，想跟我進行交流，歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 
 - [Read from and write to a serial port](https://developer.chrome.com/docs/capabilities/serial)
 - [Communicating with Bluetooth devices over JavaScript](https://developer.chrome.com/docs/capabilities/bluetooth)

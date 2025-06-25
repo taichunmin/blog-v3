@@ -149,7 +149,7 @@ Postman 也支援匯入 OpenAPI 的檔案，你可以跟著 Postman 網站上的
 ## 原始碼及參考連結
 
 ::: tip
-本文範例程式的原始碼授權為 MIT License，如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+本文範例程式的原始碼授權為 MIT License，如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [新聞: LINE 2023/7/5 發佈的公告](https://developers.line.biz/en/news/2023/07/05/open-api/)

@@ -91,7 +91,7 @@ LINE 在 2023/7/4 發佈了幾個跟官方帳號開發者有關的新功能：�
 ## 原始碼及參考連結
 
 ::: tip
-本文範例程式的原始碼授權為 MIT License，如果有疑問可以透過 [Facebook](https://www.facebook.com/taichunmin) 跟我交流。
+本文範例程式的原始碼授權為 MIT License，如果有疑問歡迎透過 [Facebook](https://www.facebook.com/taichunmin) 跟我聯繫。
 :::
 
 * [新聞: LINE 2023/7/4 發佈的公告 1](https://developers.line.biz/en/news/2023/07/04/messaging-api-updated/)
