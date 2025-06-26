@@ -1,4 +1,7 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+
+import tailwindcss from '@tailwindcss/vite'
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-05-15',
   devtools: { enabled: true },
@@ -12,9 +15,8 @@ export default defineNuxtConfig({
     '@nuxt/scripts',
     '@nuxt/ui',
     '@nuxtjs/google-fonts',
+    '@nuxtjs/tailwindcss',
   ],
-
-  css: ['~/assets/sass/main.sass'],
 
   app: {
     head: {
@@ -34,6 +36,14 @@ export default defineNuxtConfig({
       autoSubfolderIndex: false,
     },
   },
+
+  vite: {
+    plugins: [
+      tailwindcss(),
+    ],
+  },
+
+  css: ['~/assets/css/main.css'],
 
   content: {
     watch: { port: 4000, showURL: true },

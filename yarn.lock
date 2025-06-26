@@ -2080,7 +2080,7 @@
     postcss "^8.4.41"
     tailwindcss "4.1.10"
 
-"@tailwindcss/vite@^4.1.6", "@tailwindcss/vite@^4.1.7":
+"@tailwindcss/vite@^4.1.10", "@tailwindcss/vite@^4.1.6", "@tailwindcss/vite@^4.1.7":
   version "4.1.10"
   resolved "https://registry.yarnpkg.com/@tailwindcss/vite/-/vite-4.1.10.tgz#9ffa396a3f85d31f53eeaa4bac33eb0286bc955d"
   integrity sha512-QWnD5HDY2IADv+vYR82lOhqOlS1jSCUUAmfem52cXAhRTKxpDh3ARX8TTXJTCCO7Rv7cD2Nlekabv02bwP3a2A==
@@ -8832,7 +8832,7 @@ tailwind-variants@^1.0.0:
   dependencies:
     tailwind-merge "3.0.2"
 
-tailwindcss@4.1.10, tailwindcss@^4.1.6, tailwindcss@^4.1.7:
+tailwindcss@4.1.10, tailwindcss@^4.1.10, tailwindcss@^4.1.6, tailwindcss@^4.1.7:
   version "4.1.10"
   resolved "https://registry.yarnpkg.com/tailwindcss/-/tailwindcss-4.1.10.tgz#515741b0a79316d1971d182f7fbc435b68679373"
   integrity sha512-P3nr6WkvKV/ONsTzj6Gb57sWPMX29EPNPopo7+FcpkQaNsrNpZ1pv8QmrYI2RqEKD7mlGqLnGovlcYnBK0IqUA==

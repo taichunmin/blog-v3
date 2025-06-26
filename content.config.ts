@@ -1,18 +1,21 @@
-import { defineContentConfig, defineCollection, z } from '@nuxt/content'
+import { defineCollection, defineContentConfig, z } from '@nuxt/content'
 
 export default defineContentConfig({
   collections: {
     content: defineCollection({
       type: 'page',
-      source: '**/*.md',
+      source: {
+        include: '**/*.md',
+        exclude: ['blog/*.md'],
+      },
     }),
     blog: defineCollection({
       source: 'blog/*.md',
       type: 'page',
       schema: z.object({
-        tags: z.array(z.string()).or(z.any().transform(() => undefined)).default([]),
-        image: z.string().or(z.any().transform(() => undefined)).optional(),
         date: z.date(),
+        image: z.string().or(z.any().transform(() => undefined)).optional(),
+        tags: z.array(z.string()).or(z.any().transform(() => undefined)).default([]),
       }),
     }),
   },
