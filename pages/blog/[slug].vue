@@ -5,7 +5,6 @@ const { data: post } = await useAsyncData(`blog-${slug}`, () => {
 })
 </script>
 
-<template>
-  <!-- Render the blog post as Prose & Vue components -->
-  <ContentRenderer :value="post" />
+<template lang="pug">
+  ContentRenderer(:value="post")
 </template>

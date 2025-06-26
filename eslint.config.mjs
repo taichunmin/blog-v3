@@ -5,6 +5,7 @@ import withNuxt from './.nuxt/eslint.config.mjs'
 export default withNuxt([
   {
     rules: {
+      '@typescript-eslint/no-unused-vars': 'off',
       'comma-dangle': ['error', {
         arrays: 'always-multiline',
         objects: 'always-multiline',

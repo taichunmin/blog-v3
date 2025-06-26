@@ -7,11 +7,9 @@ const { data: blogs } = await useAsyncData('blog-index', () => {
 })
 </script>
 
-<template>
-  <div>
-    <NuxtLink v-for="blog in blogs" :key="blog.path" :to="blog.path">
-      <h2>{{ blog.title }}</h2>
-      <p>{{ blog.description }}</p>
-    </NuxtLink>
-  </div>
+<template lang="pug">
+  #pages-blog-index
+    NuxtLink(v-for="blog in blogs" :key="blog.path" :to="blog.path")
+      h2 {{ blog.title }}
+      p {{ blog.description }}
 </template>

@@ -11,7 +11,23 @@ export default defineNuxtConfig({
     '@nuxt/image',
     '@nuxt/scripts',
     '@nuxt/ui',
+    '@nuxtjs/google-fonts',
   ],
+
+  css: ['~/assets/sass/main.sass'],
+
+  app: {
+    head: {
+      charset: 'utf-8',
+      viewport: 'width=device-width, initial-scale=1, shrink-to-fit=no',
+      htmlAttrs: {
+        lang: 'zh-Hant', // https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry
+      },
+      link: [
+        { rel: 'shortcut icon', type: 'image/png', href: '/favicon.png' },
+      ],
+    },
+  },
 
   nitro: {
     prerender: {
