@@ -4,7 +4,7 @@ export default defineContentConfig({
   collections: {
     content: defineCollection({
       type: 'page',
-      source: '**/*.md'
+      source: '**/*.md',
     }),
     blog: defineCollection({
       source: 'blog/*.md',
@@ -15,5 +15,5 @@ export default defineContentConfig({
         date: z.date(),
       }),
     }),
-  }
+  },
 })
