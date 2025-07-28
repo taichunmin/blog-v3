@@ -14,6 +14,7 @@ export default defineNuxtConfig({
     '@nuxt/image',
     '@nuxt/scripts',
     '@nuxt/ui',
+    '@nuxtjs/color-mode',
     '@nuxtjs/google-fonts',
     '@nuxtjs/tailwindcss',
   ],
