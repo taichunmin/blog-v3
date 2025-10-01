@@ -104,7 +104,7 @@ module.exports = {
     [
       'robots',
       {
-        host: "https://taichunmin.idv.tw", // You have to provide the host URL
+        host: "https://taichunmin.idv.tw/blog-v3", // You have to provide the host URL
         disallowAll: false,
         allowAll: true,
         sitemap: "/sitemap.xml",
